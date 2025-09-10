@@ -1,8 +1,8 @@
 # Mypythonproject123
 def show_balance(balance):
 print("**********")
-print(f"Your balannce is {balance:.2f}")
-pint ("**********)
+print(f"Your balance is {balance:.2f}")
+print ("**********)
 def deposit (balance):
 print("**********")
 def deposit (balance):
@@ -13,9 +13,9 @@ print("**********")
 return balance
 def withdraw(balance):
 print("***********")
-amount= float (input ('enter an amount to be withdy:"))
+amount= float (input ('enter an amount to be withdrawn:"))
 If amount>balance:
-print("Insufficient fund")
+print("Insufficient funds")
 else:
 balance== amount print (F'${amount:.2f} has been withdrawn") 
 print("***********")
@@ -40,7 +40,7 @@ balance= deposit (balance)
 elif choice=="3":
 balance= Withdraw(balance)
 elif choice =="4":
-is__runninh= false print("Thanks your gor using our banking program ')
+is__running= false print("Thanks your for using our banking program")
 else:
-print("Invalid choice, please try again".)
+print("Invalid choice, please try again")
 main()
